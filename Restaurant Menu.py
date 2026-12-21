@@ -1,7 +1,5 @@
 from tkinter import *
 from tkinter import messagebox
-import utils.transport
-import utils.session
 window=Tk()
 listbox=Listbox(window,bg="#f7ffde",font=("Constantia",30),width=15,selectmode=MULTIPLE)
 def submit():
